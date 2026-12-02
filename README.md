@@ -12,7 +12,7 @@ Disusun Oleh:
 | 2 | Najwa Khaylawati | 2310511008 |
 | 3 | Nurhaliza | 2310511028 |
 
-# PAPERFIND – Academic Research Discovery
+# PAPERFIND – Academic Research Retrieval
 
 PAPERFIND merupakan sistem pencarian artikel ilmiah yang dikembangkan untuk membantu pengguna menemukan referensi akademik berdasarkan kata kunci. Sistem ini menerapkan **Boolean Retrieval** dan **Vector Space Model (VSM) menggunakan TF-IDF dan Cosine Similarity**. PAPERFIND dikembangkan menggunakan Python di Google Colab dan menyediakan antarmuka pencarian berbasis Gradio.
 
